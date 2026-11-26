@@ -6,6 +6,7 @@ import Reveal from "@/components/Reveal";
 import HoverFX from "@/components/HoverFX";
 import FocusColor from "@/components/FocusColor";
 import "./globals.css";
+import OjdznCredit from "../components/OjdznCredit";
 
 const serif = Hedvig_Letters_Serif({ variable: "--font-serif", subsets: ["latin"] });
 const sans = Hedvig_Letters_Sans({ variable: "--font-sans", subsets: ["latin"], weight: "400" });
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Reveal />
         <main id="main" className="main">{children}</main>
         <Footer />
+        <OjdznCredit from="celestajonah" />
         <HoverFX />
         <FocusColor />
       </body>
